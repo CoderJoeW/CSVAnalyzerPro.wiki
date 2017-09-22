@@ -6,5 +6,8 @@ In the solution explorer it should look similiar to this
 
 ![](https://github.com/flaminggenius/CSVAnalyzerPro/blob/master/PluginDevResources/Docs/img/sol-reference-example.png)
 
-Right click on References 
+Right click on `References` and select `Add Reference` then select `Browse` 
 
+![](https://github.com/flaminggenius/CSVAnalyzerPro/blob/master/PluginDevResources/Docs/img/sol-browse-example.png)
+
+Now navigate to the unzipped [Reference] files, Select all the files, and add them
