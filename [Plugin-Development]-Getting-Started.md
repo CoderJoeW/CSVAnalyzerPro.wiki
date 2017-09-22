@@ -2,4 +2,4 @@ Get started developing plugins
 
 # Steps
 * [Download Reference Files](https://github.com/flaminggenius/CSVAnalyzerPro/tree/master/PluginDevResources)
-* [Add References in Visual Studio](*Add link to guide*)
+* [Add References in Visual Studio](https://github.com/flaminggenius/CSVAnalyzerPro/wiki/%5BPlugin-Development%5D-Adding-References-in-visual-studio)
