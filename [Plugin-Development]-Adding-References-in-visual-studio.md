@@ -12,4 +12,4 @@ Right click on `References` and select `Add Reference` then select `Browse`
 
 Now navigate to the unzipped [Reference](https://github.com/flaminggenius/CSVAnalyzerPro/tree/master/PluginDevResources) files, Select all the files, and add them
 
-Thats all there is to it and your ready to continue
+Thats all there is to it and your ready to start digging into some code!
