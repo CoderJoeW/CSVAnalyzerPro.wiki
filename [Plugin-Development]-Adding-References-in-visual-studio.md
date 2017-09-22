@@ -2,3 +2,9 @@ Create a class library(.NET Framework) application and name your project the sam
 
 In this example I will be calling my project/plugin `BlackGridTheme`
 
+In the solution explorer it should look similiar to this
+
+![](https://github.com/flaminggenius/CSVAnalyzerPro/blob/master/PluginDevResources/Docs/img/sol-reference-example.png)
+
+Right click on References 
+
