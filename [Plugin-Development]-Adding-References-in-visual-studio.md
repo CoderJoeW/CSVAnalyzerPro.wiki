@@ -10,4 +10,6 @@ Right click on `References` and select `Add Reference` then select `Browse`
 
 ![](https://github.com/flaminggenius/CSVAnalyzerPro/blob/master/PluginDevResources/Docs/img/sol-browse-example.png)
 
-Now navigate to the unzipped [Reference] files, Select all the files, and add them
+Now navigate to the unzipped [Reference](https://github.com/flaminggenius/CSVAnalyzerPro/tree/master/PluginDevResources) files, Select all the files, and add them
+
+Thats all there is to it and your ready to continue
