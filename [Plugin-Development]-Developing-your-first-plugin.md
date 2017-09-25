@@ -129,3 +129,5 @@ I went into detail commenting the code hopefully everything makes sense. You can
 For a pre-built example of this please [Download it here](https://github.com/flaminggenius/CSVAnalyzerPro/tree/master/PluginDevResources/ExamplePlugins)
 
 For more information please see the documentation on [`Syncfusion`'s `GridDataBoundGrid`](https://help.syncfusion.com/windowsforms/databoundgrid/getting-started)
+
+This is a minimalistic example of what all you can theres much more you can do if you put your mind to it :)
