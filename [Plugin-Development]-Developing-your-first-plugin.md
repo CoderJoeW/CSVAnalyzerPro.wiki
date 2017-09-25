@@ -1,6 +1,6 @@
 If you have not already please see [Getting Started](https://github.com/flaminggenius/CSVAnalyzerPro/wiki/%5BPlugin-Development%5D-Getting-Started)
 
-We will be continuing with our plugin `BlackGridTheme`
+We will be continuing with our plugin `BlackGridTheme`(Renamed BlackGridPlugin)
 
 Our class currently looks like this
 
@@ -11,7 +11,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlackGridTheme
+namespace BlackGridPlugin
 {
     public class Class1
     {
@@ -31,7 +31,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlackGridTheme{
+namespace BlackGridPlugin{
     public class Class1 : IPlugin{
 
     }
@@ -39,3 +39,26 @@ namespace BlackGridTheme{
 ```
 If you see errors thats normal cause we havent implemented any definitions yet
 
+Since in this plugin we will be modifying the datagrid and our program uses `syncfusion` we will need to add a reference to the grid class of syncfusion
+
+```c#
+using CSV_Analyzer_Pro.Core.PluginSystem;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Syncfusion.Windows.Forms.Grid;
+
+namespace BlackThemePlugin{
+    public class Class1 :IPlugin{
+        
+    }
+}
+```
+
+Now we can begin add our definitions
+
+```c#
+
+```
