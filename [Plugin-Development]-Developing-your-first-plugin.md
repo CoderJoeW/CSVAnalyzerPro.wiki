@@ -1,5 +1,7 @@
 If you have not already please see [Getting Started](https://github.com/flaminggenius/CSVAnalyzerPro/wiki/%5BPlugin-Development%5D-Getting-Started)
 
+For source code of this example please visit [GDBGExample](https://github.com/flaminggenius/CSVAnalyzerPro/tree/master/CSV%20Analyzer%20Pro/CSV%20Analyzer%20Pro/Core/PluginSystem/GDBGExample)
+
 We will be continuing with our plugin `BlackGridTheme`(Renamed BlackGridPlugin)
 
 Our class currently looks like this
