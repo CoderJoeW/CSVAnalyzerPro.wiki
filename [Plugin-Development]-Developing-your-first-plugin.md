@@ -131,3 +131,5 @@ For a pre-built example of this please [Download it here](https://github.com/fla
 For more information please see the documentation on [`Syncfusion`'s `GridDataBoundGrid`](https://help.syncfusion.com/windowsforms/databoundgrid/getting-started)
 
 This is a minimalistic example of what all you can theres much more you can do if you put your mind to it :)
+
+Now your ready for [Whats Next](https://github.com/flaminggenius/CSVAnalyzerPro/wiki/Whats-Next)
