@@ -124,6 +124,8 @@ namespace BlackThemePlugin{
 }
 ```
 
-I went into detail commenting the code hopefully everything makes sense
+I went into detail commenting the code hopefully everything makes sense. You can now build the .dll file and put it in the plugin folder of your program to test its functionality
+
+For a pre-built example of this please [Download it here](https://github.com/flaminggenius/CSVAnalyzerPro/tree/master/PluginDevResources/ExamplePlugins)
 
 For more information please see the documentation on [`Syncfusion`'s `GridDataBoundGrid`](https://help.syncfusion.com/windowsforms/databoundgrid/getting-started)
