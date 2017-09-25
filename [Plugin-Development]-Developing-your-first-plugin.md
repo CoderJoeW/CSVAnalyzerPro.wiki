@@ -62,5 +62,68 @@ namespace BlackThemePlugin{
 Now we can begin add our definitions
 
 ```c#
+using CSV_Analyzer_Pro.Core.PluginSystem;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Syncfusion.Windows.Forms.Grid;
 
+namespace BlackThemePlugin{
+    public class Class1 : IPlugin{
+        //Specify the name of the plugin
+        public string Name {
+            get {
+                return "BlackGridTheme";
+            }
+        }
+        
+        //Specify the plugin version
+        public string Version {
+            get {
+                return "0.0.1a";
+            }
+        }
+
+        //Specify the build version the plugin is targetting
+        //Older plugins may not work cleanly with new builds
+        //Users will be warned if using an outdated plugin
+        public string TargetVersion {
+            get {
+                return "0.0.3";
+            }
+        }
+
+        //Describe what this plugin does
+        public string Description {
+            get {
+                return "Black theme for the dataGrid";
+            }
+        }
+
+        //Specify what framework you are targeting in the application
+        //In this example were changing the theme of the grid
+        //So we have to target that portion of the framework
+        public string TargetFramework {
+            get {
+                return "GridDataBoundGrid";
+            }
+        }
+
+        //Since we are targeting the GDBG we must implement this into our action
+        //This is where we handle all nessceary code
+        //You can also add calls to other functions within this function
+        //However you must call all functions through this call
+        //Or the application will never reconize the call
+        void IPlugin.Action(GridDataBoundGrid dbg){
+            //Change the theme of the grid
+            dbg.GridVisualStyles = Syncfusion.Windows.Forms.GridVisualStyles.Office2010Black;
+        }
+    }
+}
 ```
+
+I went into detail commenting the code hopefully everything makes sense
+
+For more information please see the documentation on [`Syncfusion`'s `GridDataBoundGrid`](https://help.syncfusion.com/windowsforms/databoundgrid/getting-started)
